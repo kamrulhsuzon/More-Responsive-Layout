@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flex</title>
+    <style>
+        .container {
+            display: flex;
+            gap: 30px;
+
+        }
+.box-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 0 auto;
+}
+        .box {
+            background-color: bisque;
+            border: 2px solid olive;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .items{
+            background-color: aquamarine;
+            border: 2px solid red;
+            padding: 20px;
+            border-radius: 10px;
+            width: 100px;
+
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                flex-direction: column;
+            }
+            .items{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Explore Flex</h2>
+
+    <div class="container">
+        <!-- .box*2>h3{$}+p{lorem60} -->
+        <div class="box">
+            <h3>1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis a consectetur, quisquam ea
+                repellendus quidem facilis atque autem quia nulla doloremque quod ducimus, minus beatae accusamus in.
+                Voluptatum consectetur, vero doloremque itaque sit ipsum unde nostrum ut, officia voluptas non sed velit
+                alias. Quam eaque, nobis velit at quia architecto?</p>
+        </div>
+        <div class="box">
+            <h3>2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Blanditiis, laborum molestias ipsum eveniet sed
+                molestiae culpa accusamus adipisci quos, dolores mollitia natus. Obcaecati voluptatem doloribus mollitia
+                et dolorum, assumenda in voluptates iste, soluta voluptate beatae alias eaque qui esse quam? Ducimus
+                omnis minima, voluptates pariatur explicabo libero! Repellat, possimus cum!</p>
+        </div>
+    </div>
+    <div class="box-container">
+        <!-- .items*20>{items-$} -->
+          <div class="items">items-1</div>
+          <div class="items">items-2</div>
+          <div class="items">items-3</div>
+          <div class="items">items-4</div>
+          <div class="items">items-5</div>
+          <div class="items">items-6</div>
+          <div class="items">items-7</div>
+          <div class="items">items-8</div>
+          <div class="items">items-9</div>
+          <div class="items">items-10</div>
+          <div class="items">items-11</div>
+          <div class="items">items-12</div>
+          <div class="items">items-13</div>
+          <div class="items">items-14</div>
+          <div class="items">items-15</div>
+          <div class="items">items-16</div>
+          <div class="items">items-17</div>
+          <div class="items">items-18</div>
+          <div class="items">items-19</div>
+          <div class="items">items-20</div>
+    </div>
+</body>
+
+</html>
